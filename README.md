@@ -19,7 +19,9 @@ npm run dev
 
 ## 二、极空间 NAS Docker 部署（零重建热更新配置）
 
-镜像仓库：`chenhebin/violet-ergou-website:latest`（同时支持 `linux/amd64` 极空间 Z4/Z4S/Z4Pro/Q4 与 `linux/arm64` 极空间 Z2Pro/Q2C）
+镜像仓库：`chenhebin/violet-ergou-website`
+- x86 极空间（Z4 / Z4S / Z4Pro / Q4 / T2S / Z423）：直接拉取 `chenhebin/violet-ergou-website:latest` 或 `:0.1.0`（`linux/amd64`）
+- ARM 极空间（Z2Pro / Q2C / Z2S）：拉取 `chenhebin/violet-ergou-website:0.1.0-arm64`（`linux/arm64`）
 
 > **隐私保护说明**：为避免推送到 Docker Hub 公开仓库时泄露真实手机号与邮箱，镜像默认仅内置脱敏占位；部署到极空间时通过 **环境变量** 或 **挂载目录 `/app/data/profile.json`** 运行时注入即可，无需重新打包镜像！
 
