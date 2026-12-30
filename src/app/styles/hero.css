@@ -1,0 +1,59 @@
+/* ─── Content Section Headings ─────────────────────────────────────────────── */
+.content-section {
+  padding: 170px 20px 0px;
+  text-align: center;
+  background-color: var(--bg-color);
+}
+
+.content-section.motion-cards-wrapper {
+  padding-top: 60px;
+}
+
+.content-section.service-cards-wrapper {
+  padding-top: 150px;
+  padding-bottom: 40px;
+  overflow-x: clip;
+}
+
+.title-container {
+  margin-bottom: 70px;
+  position: relative;
+  display: inline-block;
+}
+
+.main-title {
+  font-size: clamp(2.8rem, 5.8vw, 5.8rem);
+  font-family: var(--font-display);
+  font-weight: 900;
+  letter-spacing: -3px;
+  color: var(--color-black);
+  cursor: url("/svg/cursor-text.svg") 8 12, text;
+}
+
+.italic-text {
+  font-family: var(--font-serif-italic);
+  font-style: italic;
+  font-weight: 400;
+  margin-left: 4px;
+}
+
+.title-underline-svg {
+  position: absolute;
+  bottom: -16px;
+  right: 0;
+  width: 170px;
+  height: auto;
+  color: var(--color-black);
+}
+
+.title-underline-svg path {
+  stroke-dasharray: 200;
+  stroke-dashoffset: 200;
+}
+
+.section-subhint {
+  margin-top: 18px;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: rgba(26, 26, 26, 0.65);
+}

@@ -1,0 +1,379 @@
+/* ─── Navbar & Header (1:1 Awwwards SOTD Interactive Popout Architecture) ───────────── */
+.main-header {
+  width: 100%;
+  position: relative;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: transparent;
+  z-index: 1000;
+  transition: color 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  pointer-events: none;
+}
+
+.navbar > * {
+  pointer-events: auto;
+}
+
+.navbar.on-dark {
+  color: var(--bg-color);
+}
+
+.navbar.on-light {
+  color: var(--color-dark);
+}
+
+.logo-work-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  height: 55px;
+}
+
+.nav-bar__work-blob-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.logo-work-text {
+  position: relative;
+  z-index: 2;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 2rem;
+  margin-left: 60px;
+  color: inherit;
+  letter-spacing: -1px;
+  white-space: nowrap;
+  transition: color 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.logo-brand {
+  display: block;
+  width: 158px;
+  height: auto;
+  cursor: url("/svg/cursor-pointer.svg") 12 12, pointer;
+}
+
+.nav-bar__contact-svg {
+  width: 34px;
+  height: 34px;
+  display: block;
+  color: inherit;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.nav-right:hover .nav-bar__contact-svg {
+  color: #29725f;
+}
+
+/* ─── Full-screen dark overlay when navbar popout is open ─── */
+.nav-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 99;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.nav-hover-trigger {
+  position: relative;
+}
+
+.nav-popout {
+  position: absolute;
+  background: var(--bg-color);
+  color: var(--color-dark);
+  border-radius: 16px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: 100;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22);
+}
+
+.nav-popout-inner {
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-hover-trigger:hover .nav-popout,
+.nav-hover-trigger.is-open .nav-popout {
+  pointer-events: auto;
+}
+
+.nav-popout h4,
+.nav-popout p,
+.nav-popout a {
+  font-family: var(--font-display);
+  margin: 0;
+}
+
+/* --- Left Popout (Works & Quick Anchor Nav) --- */
+.nav-left .nav-popout {
+  top: 6px;
+  left: -10px;
+  width: 340px;
+  min-height: 490px;
+}
+
+.nav-left .nav-popout-inner {
+  width: 100%;
+  height: 100%;
+  padding: 88px 22px 22px 22px;
+  gap: 16px;
+}
+
+.nav-left .logo-work-container {
+  position: relative;
+  z-index: 105;
+}
+
+.nav-left:hover .logo-work-text,
+.nav-left.is-open .logo-work-text {
+  color: var(--color-dark) !important;
+}
+
+.nav-anchor-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-bottom: 10px;
+  border-bottom: 1.5px dashed rgba(26, 26, 26, 0.16);
+}
+
+.nav-anchor-pill {
+  padding: 5px 11px;
+  border-radius: 9999px;
+  border-bottom-left-radius: 2px;
+  background: rgba(26, 26, 26, 0.08);
+  color: var(--color-dark);
+  font-size: 0.78rem;
+  font-weight: 700;
+  border: none;
+  cursor: url("/svg/cursor-pointer.svg") 12 12, pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-anchor-pill:hover {
+  background: var(--color-dark);
+  color: var(--bg-color);
+}
+
+.nav-work-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: inherit;
+  text-align: left;
+  background: transparent;
+  border: none;
+  width: 100%;
+  padding: 0;
+  cursor: url("/svg/cursor-pointer.svg") 12 12, pointer;
+}
+
+.nav-work-item__img-wrap {
+  width: 68px;
+  height: 68px;
+  border-radius: 12px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.nav-work-item__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.nav-work-item__text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  min-width: 0;
+}
+
+.nav-work-badge {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 20px;
+  border-bottom-left-radius: 1px;
+  width: fit-content;
+}
+
+.badge-maroon {
+  background-color: #b1536e;
+  color: var(--color-white);
+}
+
+.badge-pink {
+  background-color: #ebb6f4;
+  color: var(--color-dark);
+}
+
+.badge-orange {
+  background-color: #f5693c;
+  color: var(--color-dark);
+}
+
+.badge-green {
+  background-color: #e6fab9;
+  color: var(--color-dark);
+}
+
+.nav-work-title {
+  font-size: 1.02rem;
+  font-weight: 800;
+  line-height: 1.22;
+  letter-spacing: -0.3px;
+}
+
+.nav-work-btn {
+  display: block;
+  width: 100%;
+  text-align: center;
+  background-color: var(--color-black);
+  color: var(--color-white);
+  padding: 16px;
+  border-radius: 12px;
+  font-weight: 800;
+  font-size: 1.15rem;
+  text-decoration: none;
+  margin-top: auto;
+  border: none;
+  cursor: url("/svg/cursor-pointer.svg") 12 12, pointer;
+}
+
+/* --- Right Popout (Contact & QR) --- */
+.nav-right .nav-popout {
+  top: 6px;
+  right: -10px;
+}
+
+.nav-right .nav-popout-inner {
+  width: 310px;
+  padding: 76px 22px 24px 22px;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+}
+
+.nav-right .logo-contact {
+  position: relative;
+  z-index: 105;
+  background: transparent;
+  border: none;
+  color: inherit;
+  cursor: url("/svg/cursor-pointer.svg") 12 12, pointer;
+}
+
+.nav-wa-qr-box {
+  width: 174px;
+  height: 174px;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 12px;
+  border: 2px solid var(--color-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-wa-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+}
+
+.nav-wa-desc {
+  font-size: 0.9rem;
+  font-weight: 500;
+  line-height: 1.45;
+  color: rgba(26, 26, 26, 0.8);
+}
+
+.nav-wa-copy-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.nav-wa-copy-btn {
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 10px;
+  background: rgba(26, 26, 26, 0.08);
+  color: var(--color-dark);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  border: none;
+  cursor: url("/svg/cursor-pointer.svg") 12 12, pointer;
+  transition: background-color 0.2s ease;
+}
+
+.nav-wa-copy-btn:hover {
+  background: var(--color-lightgreen);
+}
+
+.nav-wa-link {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 1.05rem;
+  font-weight: 800;
+  text-decoration: none;
+  color: inherit;
+  background: transparent;
+  border: none;
+  cursor: url("/svg/cursor-pointer.svg") 12 12, pointer;
+  padding-bottom: 14px;
+  margin-top: 4px;
+}
+
+.nav-wa-link-text {
+  z-index: 2;
+}
+
+.nav-wa-link-svg {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 12px;
+}
+
+.nav-wa-link-svg path {
+  stroke-dasharray: 200;
+  stroke-dashoffset: 200;
+  transition: stroke-dashoffset 0.5s ease-out;
+}
+
+.nav-hover-trigger:hover .nav-wa-link-svg path,
+.nav-hover-trigger.is-open .nav-wa-link-svg path {
+  stroke-dashoffset: 0;
+  transition-delay: 0.15s;
+}

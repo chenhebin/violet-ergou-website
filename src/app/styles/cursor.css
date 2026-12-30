@@ -1,0 +1,58 @@
+/* ─── Custom Pink Speech-Bubble Cursor (1:1 Awwwards SOTD) ─────────────────────────── */
+.cursor-bubble {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  background-color: var(--color-pink);
+  color: var(--color-black);
+  padding: 6px 11px 4px 11px;
+  border-radius: 50px 50px 50px 0px;
+  font-size: 15px;
+  font-weight: 800;
+  font-family: var(--font-display);
+  opacity: 0;
+  transform: scale(0);
+  transform-origin: left center;
+  z-index: 10000;
+  white-space: nowrap;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.16);
+}
+
+/* ─── Full-Screen Opening & Logo Transition Scribble (1:1 Awwwards SOTD) ──────────── */
+.transition-scribble {
+  position: fixed;
+  top: -50vh;
+  left: -50vw;
+  width: 200vw;
+  height: 200vh;
+  z-index: 9999;
+  pointer-events: none;
+  color: var(--color-darkblue);
+}
+
+.transition-logo {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10001;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 210px;
+}
+
+body.is-transitioning {
+  pointer-events: none !important;
+}
+
+body.is-transitioning .cursor-bubble,
+body.is-transitioning .vimeo-mute-bubble {
+  opacity: 0 !important;
+  transform: scale(0) !important;
+  display: none !important;
+}

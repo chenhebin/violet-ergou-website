@@ -1,0 +1,457 @@
+/* ─── Tablet (769px – 1348px) ────────────────────────────────────────────── */
+@media (min-width: 769px) and (max-width: 1348px) {
+  .cards-wrapper {
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 50px;
+    padding-bottom: 50px;
+    gap: 36px 24px;
+    overflow: visible;
+  }
+
+  .card {
+    position: relative;
+    left: auto !important;
+    top: auto !important;
+    transform: none !important;
+    width: 310px;
+    height: auto;
+    min-height: 430px;
+  }
+
+  .showreel__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ─── Medium screens (≤ 960px) ───────────────────────────────────────────── */
+@media (max-width: 960px) {
+  .footer-top {
+    flex-direction: column;
+    gap: 44px;
+  }
+
+  .footer-column h3,
+  .footer-column address,
+  .footer-email,
+  .footer-whatsapp {
+    font-size: 1.45rem;
+  }
+
+  .Double-marquee {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 50px 24px;
+    gap: 24px;
+    min-height: unset;
+  }
+
+  .marquee-left {
+    max-width: 100%;
+    width: 100%;
+    min-height: 290px;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+
+  .marquee-right {
+    width: 100%;
+    margin-right: 0;
+  }
+}
+
+/* ─── Mobile (≤ 768px — 390px WeChat / iPhone Clean Adaptation) ──────────── */
+@media (max-width: 768px) {
+  body,
+  a,
+  button {
+    cursor: auto !important;
+  }
+
+  .cursor-bubble,
+  .vimeo-mute-bubble {
+    display: none !important;
+  }
+
+  /* ── Navbar ─── */
+  .navbar {
+    padding: 14px 16px;
+  }
+
+  .logo-brand {
+    width: 108px;
+  }
+
+  .logo-work-container {
+    width: 44px;
+    height: 40px;
+  }
+
+  .logo-work-text {
+    font-size: 1.45rem;
+    margin-left: 50px;
+  }
+
+  .nav-bar__contact-svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .nav-left .nav-popout {
+    width: min(88vw, 310px);
+    min-height: 430px;
+  }
+
+  .nav-right .nav-popout-inner {
+    width: min(86vw, 290px);
+  }
+
+  /* ── Hero ─── */
+  .vimeo-hero {
+    width: calc(100% - 14px);
+    height: calc(100svh - 14px);
+    min-height: 580px;
+    margin: 7px auto;
+    border-radius: 18px;
+  }
+
+  .vimeo-hero__rec-bar {
+    top: 72px;
+    left: 16px;
+    right: 16px;
+  }
+
+  .home-header__title {
+    bottom: 72px;
+    padding: 0 18px;
+  }
+
+  .vimeo-hero__title {
+    font-size: clamp(1.95rem, 8.6vw, 2.8rem);
+    letter-spacing: -1px;
+  }
+
+  .vimeo-hero__stats-row {
+    margin-top: 16px;
+    gap: 6px;
+  }
+
+  .vimeo-hero__stat-pill {
+    padding: 5px 10px;
+    font-size: 0.74rem;
+  }
+
+  .vimeo-hero__controls {
+    bottom: 16px;
+    left: 16px;
+  }
+
+  /* ── HorizontalWords ─── */
+  .horizontal-words__h2 {
+    font-size: 14vw;
+  }
+
+  .horizontal-words__bottom-text {
+    transform: translate(-50%, 6.5em);
+  }
+
+  .horizontal-words__bottom-text-l {
+    font-size: 0.96rem;
+    padding: 0 12px;
+  }
+
+  .horizontal-words__arrow-svg {
+    width: 13em;
+  }
+
+  /* ── MotionCards ─── */
+  .motion-card-section {
+    padding: 64px 18px 80px;
+  }
+
+  .motion-card__title {
+    letter-spacing: -2px;
+  }
+
+  .motion-card__sticker--top {
+    width: 82px;
+    right: -12px;
+    top: -18px;
+  }
+
+  .motion-card__cards-area {
+    height: auto;
+    margin: 28px auto 44px;
+  }
+
+  .motion-card__blob {
+    width: 310px;
+    height: 310px;
+    transform: translate(-50%, -50%);
+  }
+
+  .motion-card__cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    height: auto;
+  }
+
+  .motion-card__card {
+    width: 100%;
+    height: 225px;
+    left: 0 !important;
+    bottom: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  .motion-card__card--1 {
+    transform: rotate(-2deg);
+  }
+  .motion-card__card--2 {
+    transform: rotate(2deg);
+  }
+  .motion-card__card--3 {
+    transform: rotate(-1.5deg);
+  }
+  .motion-card__card--4 {
+    transform: rotate(1.5deg);
+  }
+
+  .motion-card__floating-labels {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 18px;
+  }
+
+  .motion-card__floating-label {
+    position: static;
+    transform: none;
+    padding: 6px 12px;
+  }
+
+  .motion-card__floating-text {
+    font-size: 0.82rem;
+  }
+
+  .motion-card__description {
+    font-size: 0.98rem;
+  }
+
+  /* ── Showreel Works ─── */
+  .showreel-section {
+    padding: 80px 18px;
+  }
+
+  .showreel__grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  /* ── Service / Honor Cards (GSAP Mobile Stack) ─── */
+  .content-section.service-cards-wrapper {
+    padding: 84px 0 30px;
+    overflow: visible;
+  }
+
+  .title-container {
+    margin-bottom: 42px;
+  }
+
+  .main-title {
+    font-size: 2.5rem;
+    letter-spacing: -1.5px;
+  }
+
+  .title-underline-svg {
+    width: 110px;
+    bottom: -10px;
+  }
+
+  .cards-wrapper {
+    position: relative !important;
+    display: block !important;
+    width: 100% !important;
+    margin: 0 auto !important;
+    overflow: visible !important;
+  }
+
+  .card {
+    width: 86vw;
+    max-width: 340px;
+    min-height: 430px;
+    height: auto;
+  }
+
+  /* ── Double Marquee (2-row horizontal touch scroll on mobile) ─── */
+  .marquee-left h2 {
+    font-size: 2.4rem;
+    letter-spacing: -1.2px;
+    margin-bottom: 0;
+    margin-right: 0;
+  }
+
+  .marquee-underline {
+    top: 5.1rem;
+    left: 4.5rem;
+    width: 80px;
+  }
+
+  .marquee-blob-container {
+    width: 220px;
+    height: 250px;
+    top: 48%;
+    left: 26%;
+  }
+
+  .marquee-svg-item:nth-child(1) {
+    width: 62px;
+    bottom: 8%;
+    left: 56%;
+  }
+
+  .marquee-svg-item:nth-child(2) {
+    width: 200px;
+    bottom: -6%;
+    left: 55%;
+  }
+
+  .marquee-right {
+    display: grid;
+    grid-template-rows: 138px 138px;
+    grid-auto-flow: column;
+    grid-auto-columns: 164px;
+    gap: 10px;
+    width: 100%;
+    height: auto;
+    padding: 16px 0 24px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .marquee-right::-webkit-scrollbar {
+    display: none;
+  }
+
+  .marquee-column {
+    display: contents;
+  }
+
+  .marquee-column::before,
+  .marquee-column::after {
+    display: none;
+  }
+
+  .marquee-column:nth-child(1) .marquee-track,
+  .marquee-column:nth-child(2) .marquee-track {
+    display: contents;
+    animation: none;
+  }
+
+  .marquee-item {
+    width: 164px;
+    height: 138px;
+    padding: 12px;
+  }
+
+  .marquee-tile__title {
+    font-size: 1.05rem;
+  }
+
+  .marquee-tile__sub {
+    font-size: 0.72rem;
+  }
+
+  /* ── Photography Strip ─── */
+  .photo-archive-section {
+    padding: 20px 16px 56px;
+  }
+
+  .photo-frame-card {
+    width: 228px;
+  }
+
+  /* ── Footer ─── */
+  .main-footer {
+    padding: 6px;
+  }
+
+  .footer-inner {
+    padding: 46px 20px 28px;
+    border-radius: 16px;
+    min-height: 92svh;
+  }
+
+  .footer-top {
+    gap: 32px;
+  }
+
+  .footer-bottom {
+    margin-top: 150px;
+  }
+
+  .footer-big-text {
+    margin-bottom: -18px;
+  }
+
+  .sticker-boom {
+    left: 0%;
+    bottom: 14%;
+    width: 82px;
+  }
+
+  .sticker-smiley {
+    left: 24%;
+    bottom: 6%;
+    width: 76px;
+  }
+
+  .sticker-heart {
+    left: 46%;
+    bottom: 20%;
+    width: 74px;
+  }
+
+  .footer-sticker.sticker-hands {
+    left: 56%;
+    bottom: 2%;
+    width: 82px;
+  }
+
+  .footer-sticker.sticker-100 {
+    left: 68%;
+    bottom: 24%;
+    width: 76px;
+  }
+
+  .footer-sticker.sticker-camera {
+    right: 2%;
+    bottom: 8%;
+    width: 80px;
+  }
+
+  .footer-credits-wrapper {
+    margin-right: -8px;
+    margin-bottom: -10px;
+  }
+
+  .credits-content {
+    gap: 18px;
+    padding: 18px 16px;
+  }
+
+  .credits-label {
+    font-size: 0.85rem;
+  }
+
+  .credits-name {
+    font-size: 0.9rem;
+  }
+}

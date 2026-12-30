@@ -1,0 +1,268 @@
+/* ─── MotionCard Section (1:1 Awwwards SOTD Inertia Cards + Organic Blob + Labels) ─── */
+.motion-card-section {
+  position: relative;
+  width: 100%;
+  padding: 90px 60px 120px;
+  text-align: center;
+  overflow: hidden;
+  z-index: 1;
+  background-color: var(--bg-color);
+}
+
+.motion-card__heading {
+  max-width: 960px;
+  margin: 0 auto 48px;
+  position: relative;
+}
+
+.motion-card__title {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 6.6vw, 6.6rem);
+  font-weight: 850;
+  line-height: 1.02;
+  letter-spacing: -4px;
+  color: var(--color-dark);
+  margin-bottom: 0;
+  cursor: url("/svg/cursor-text.svg") 8 12, text;
+}
+
+.motion-card__subtitle {
+  font-family: var(--font-serif-italic);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(3rem, 6.8vw, 6.8rem);
+  line-height: 1.12;
+  letter-spacing: -2px;
+  color: var(--color-dark);
+  position: relative;
+  display: inline-block;
+  margin-top: 4px;
+}
+
+.motion-card__sticker {
+  position: absolute;
+  display: inline-block;
+  pointer-events: none;
+}
+
+.motion-card__sticker--top {
+  top: -28px;
+  right: -54px;
+  width: 132px;
+  height: auto;
+  transform: rotate(-10deg);
+}
+
+.motion-card__underline-svg {
+  display: block;
+  max-width: 680px;
+  margin: -18px auto 0;
+  color: var(--color-dark);
+  height: auto;
+}
+
+/* ─── Part 2: Cards Area ─── */
+.motion-card__cards-area {
+  position: relative;
+  width: 100%;
+  max-width: 1120px;
+  height: 540px;
+  margin: 40px auto 75px;
+}
+
+.motion-card__blob {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-112%, -46%);
+  width: 560px;
+  height: 480px;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.motion-card__blob-svg {
+  width: 100%;
+  height: 100%;
+}
+
+.motion-card__cards {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+}
+
+.motion-card__card {
+  position: relative;
+  width: clamp(210px, 17vw, 265px);
+  height: clamp(275px, 22vw, 345px);
+  border-radius: 0.45rem;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.16);
+  flex-shrink: 0;
+  border: none;
+  background-color: #d9d2cb;
+  cursor: url("/svg/cursor-pointer.svg") 12 12, pointer;
+  padding: 0;
+  text-align: left;
+}
+
+.motion-card__card-image {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.motion-card__card-image .cover-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s ease;
+}
+
+.motion-card__card:hover .cover-image {
+  transform: scale(1.05);
+}
+
+.motion-card__card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 48%, rgba(0, 0, 0, 0.72) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 18px;
+  color: #ffffff;
+}
+
+.motion-card__tag {
+  align-self: flex-start;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  border-bottom-left-radius: 2px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--color-dark);
+}
+
+.motion-card__stat-value {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 2.8vw, 2.8rem);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -1.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.motion-card__stat-label {
+  margin-top: 6px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.motion-card__stat-cta {
+  margin-top: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--color-lightgreen);
+  letter-spacing: 0.06em;
+}
+
+/* 4 Cards Tilted Overlapping Geometry (1:1 Awwwards SOTD) */
+.motion-card__card--1 {
+  transform: rotate(-6deg);
+  margin-right: -1.8vw;
+  z-index: 1;
+}
+
+.motion-card__card--2 {
+  transform: rotate(6deg);
+  margin-right: -1.8vw;
+  left: -1.2rem;
+  bottom: -2.4rem;
+  z-index: 2;
+}
+
+.motion-card__card--3 {
+  transform: rotate(-6deg);
+  margin-right: -1.8vw;
+  left: -2rem;
+  z-index: 3;
+}
+
+.motion-card__card--4 {
+  transform: rotate(4deg);
+  z-index: 4;
+  bottom: -1.8rem;
+  left: -2.6rem;
+}
+
+/* ─── Floating Speech-Bubble Labels (1:1 Awwwards SOTD) ─── */
+.motion-card__floating-labels {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.motion-card__floating-label {
+  position: absolute;
+  pointer-events: auto;
+  padding: 7px 16px;
+  border-radius: 9999px;
+  border-bottom-left-radius: 0;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+  cursor: url("/svg/cursor-pointer.svg") 12 12, pointer;
+}
+
+.motion-card__floating-text {
+  pointer-events: none;
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--color-dark);
+}
+
+.motion-card__floating-label--pink {
+  background-color: #efbbd8;
+  top: 24%;
+  left: 26%;
+}
+
+.motion-card__floating-label--orange {
+  background-color: #f4825c;
+  top: 76%;
+  left: 48%;
+}
+
+.motion-card__floating-label--red {
+  background-color: #dcec9d;
+  top: 38%;
+  left: 84%;
+}
+
+/* ─── Bottom Paragraph ─── */
+.motion-card__footer-text {
+  max-width: 680px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.motion-card__description {
+  font-family: var(--font-body);
+  font-size: 1.2rem;
+  font-weight: 500;
+  line-height: 1.75;
+  color: var(--color-dark);
+  letter-spacing: -0.2px;
+  cursor: url("/svg/cursor-text.svg") 8 12, text;
+}

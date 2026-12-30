@@ -1,0 +1,330 @@
+/* ─── Footer Shell (1:1 Awwwards SOTD Iconic Cobalt Blue Rounded Full-Height Card) ─── */
+.main-footer {
+  padding: 10px;
+  background-color: var(--bg-color);
+}
+
+.footer-inner {
+  background-color: var(--color-darkblue);
+  border-radius: 20px;
+  padding: 80px 44px 40px;
+  position: relative;
+  overflow: hidden;
+  min-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* ─── Top Row ─── */
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  position: relative;
+  z-index: 5;
+}
+
+.footer-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: var(--color-white);
+}
+
+.footer-badge {
+  display: inline-block;
+  font-family: var(--font-display);
+  padding: 7px 15px;
+  background: var(--color-white);
+  color: var(--color-black);
+  border-radius: 20px;
+  border-bottom-left-radius: 1px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  width: fit-content;
+  cursor: url("/svg/cursor-text.svg") 8 12, text;
+}
+
+.footer-column h3 {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 900;
+  line-height: 1.18;
+  letter-spacing: -0.8px;
+  cursor: url("/svg/cursor-pointer.svg") 12 12, pointer;
+  margin: 0;
+}
+
+.footer-column address {
+  font-family: var(--font-display);
+  font-style: normal;
+  font-size: 1.85rem;
+  font-weight: 900;
+  line-height: 1.25;
+  cursor: url("/svg/cursor-text.svg") 8 12, text;
+}
+
+.footer-map-link {
+  color: var(--color-white);
+  text-decoration: none;
+  font-size: 1.05rem;
+  font-weight: 700;
+  width: fit-content;
+  padding-bottom: 4px;
+  margin-top: 6px;
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  background: transparent;
+  border: none;
+  padding-left: 0;
+  cursor: url("/svg/cursor-pointer.svg") 12 12, pointer;
+}
+
+.footer-map-link span {
+  cursor: url("/svg/cursor-pointer.svg") 12 12, pointer;
+}
+
+.draw-btn__svg {
+  width: 115px;
+  height: auto;
+  margin-top: 4px;
+}
+
+.footer-email {
+  font-size: 1.75rem;
+  font-weight: 900;
+  color: var(--color-white);
+  text-decoration: none;
+  letter-spacing: -0.4px;
+  width: fit-content;
+  display: inline-block;
+  background: transparent;
+  border: none;
+  padding: 0;
+  text-align: left;
+  cursor: url("/svg/cursor-pointer.svg") 12 12, pointer;
+}
+
+.footer-whatsapp {
+  font-size: 1.9rem;
+  font-weight: 800;
+  margin-top: -6px;
+  color: var(--color-lightgreen);
+  text-decoration: none;
+  width: fit-content;
+  display: inline-block;
+  background: transparent;
+  border: none;
+  padding: 0;
+  text-align: left;
+  cursor: url("/svg/cursor-pointer.svg") 12 12, pointer;
+}
+
+.footer-note {
+  font-size: 0.92rem;
+  opacity: 0.85;
+  line-height: 1.45;
+  cursor: url("/svg/cursor-text.svg") 8 12, text;
+}
+
+/* ─── Social Icons (1:1 Chunky 48px Wiggle Icons) ─── */
+.footer-socials {
+  display: flex;
+  gap: 18px;
+  margin-top: 6px;
+}
+
+.single-social {
+  color: var(--color-white);
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: url("/svg/cursor-pointer.svg") 12 12, pointer;
+}
+
+.single-social svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* ─── Bottom Giant Wordmark & Stickers ─── */
+.footer-bottom {
+  position: relative;
+  width: 100%;
+  margin-top: 60px;
+}
+
+.footer-big-text {
+  width: 100%;
+  color: var(--color-white);
+  text-align: center;
+  pointer-events: none;
+  user-select: none;
+  margin-bottom: -48px;
+}
+
+.footer-logo__svg {
+  width: 104%;
+  height: auto;
+  margin-left: -2%;
+}
+
+.footer-bottom-row {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* ─── Credits Pop-out (1:1 Awwwards SOTD Expanding Box) ─── */
+.footer-credits-wrapper {
+  position: relative;
+  pointer-events: auto;
+  margin-right: -18px;
+  margin-bottom: -18px;
+  z-index: 100;
+}
+
+.footer-credits-wrapper::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: -10px;
+  right: -10px;
+  height: calc(100% + 25px);
+  pointer-events: auto;
+}
+
+.footer-credits {
+  background: var(--color-black);
+  font-family: var(--font-display);
+  color: var(--color-white);
+  padding: 5px 14px;
+  border-radius: 20px;
+  border-bottom-left-radius: 1px;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 700;
+  pointer-events: auto;
+  letter-spacing: 0.4px;
+  display: inline-block;
+  position: relative;
+  z-index: 2;
+  border: none;
+  cursor: url("/svg/cursor-pointer.svg") 12 12, pointer;
+}
+
+.credits-box {
+  position: absolute;
+  bottom: calc(100% + 14px);
+  right: 0;
+  background: var(--color-black);
+  border-radius: 12px;
+  opacity: 0;
+  visibility: hidden;
+  transform-origin: bottom right;
+  border: 3px solid var(--color-white);
+  pointer-events: auto;
+  overflow: hidden;
+  z-index: 1;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+.credits-content {
+  display: flex;
+  gap: 34px;
+  padding: 28px 24px;
+  white-space: nowrap;
+  width: max-content;
+  height: max-content;
+}
+
+.credits-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.credits-label {
+  color: var(--color-white);
+  font-size: 1.15rem;
+  font-weight: 900;
+  font-family: var(--font-display);
+}
+
+.credits-name {
+  color: var(--color-lightgreen);
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: var(--font-display);
+  text-decoration: none;
+  display: inline-block;
+}
+
+/* ─── Footer Proximity Physics Stickers (1:1 Layout) ─── */
+.footer-stickers {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.footer-sticker {
+  position: absolute;
+  width: 118px;
+  height: auto;
+  pointer-events: auto;
+  cursor: url("/svg/cursor-pointer.svg") 12 12, pointer;
+}
+
+.sticker-boom {
+  left: -1%;
+  bottom: 14%;
+  width: 148px;
+}
+
+.sticker-smiley {
+  left: 19%;
+  bottom: 44%;
+  width: 120px;
+}
+
+.sticker-heart {
+  left: 44%;
+  bottom: 28%;
+  width: 124px;
+}
+
+.footer-sticker.sticker-hands {
+  left: 55%;
+  bottom: 2%;
+  width: 128px;
+}
+
+.footer-sticker.sticker-100 {
+  left: 62%;
+  bottom: 54%;
+  width: 128px;
+}
+
+.footer-sticker.sticker-camera {
+  right: 7%;
+  bottom: 15%;
+  width: 132px;
+}

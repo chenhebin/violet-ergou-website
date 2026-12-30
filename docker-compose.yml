@@ -1,0 +1,32 @@
+services:
+  violet-ergou-website:
+    image: chenhebin/violet-ergou-website:latest
+    container_name: violet-ergou-website
+    restart: unless-stopped
+    ports:
+      - "3080:3000"
+    environment:
+      # ─── 基础个人信息（在极空间 Docker 界面直接修改环境变量即可，无需重打镜像）───
+      PROFILE_NAME_ZH: "王静茹"
+      PROFILE_NAME_EN: "jingru."
+      PROFILE_AGE: "23岁"
+      PROFILE_ROLE: "剪辑师 / 编导 / 摄影摄像与后期"
+      PROFILE_LOCATION: "福建 · 厦门 / 漳州"
+      PROFILE_AVAILABILITY: "开放高级编导 / 剪辑 / 摄影岗位 :)"
+      PROFILE_SCHOOL: "漳州科技学院"
+      PROFILE_MAJOR: "数字媒体艺术设计（大专）"
+      # 隐私安全：镜像内不含真实手机号与邮箱，部署时在此填入（或设 PROFILE_HIDE_PHONE=true 隐藏手机号）
+      PROFILE_EMAIL: "contact@example.com"
+      PROFILE_PHONE: ""
+      PROFILE_WECHAT: ""
+      # 可选：自定义首屏视频 / 封面 / 二维码 / 简历（也可直接把文件丢进挂载目录 data/uploads/ 自动识别）
+      # PROFILE_HERO_VIDEO: "/uploads/showreel.mp4"
+      # PROFILE_HERO_POSTER: "/uploads/hero.jpg"
+      # PROFILE_WECHAT_QR: "/uploads/wechat-qr.png"
+      # PROFILE_RESUME_PDF: "/uploads/resume.pdf"
+      DATA_DIR: "/app/data"
+    volumes:
+      # 将极空间本地文件夹挂载到 /app/data：
+      # - 放入 profile.json 可深度覆盖作品/奖项/摄影列表
+      # - 放入 uploads/showreel.mp4、uploads/hero.jpg、uploads/wechat-qr.png、uploads/resume.pdf 自动热更新生效
+      - ./data:/app/data

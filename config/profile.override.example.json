@@ -1,0 +1,33 @@
+{
+  "identity": {
+    "nameZh": "王静茹",
+    "nameEn": "jingru.",
+    "age": "23岁",
+    "roleHeadline": "剪辑师 / 编导 / 摄影摄像与后期",
+    "location": "福建 · 厦门 / 漳州"
+  },
+  "contact": {
+    "email": "your-email@example.com",
+    "phone": "13900000000",
+    "wechatId": "your_wechat_id",
+    "wechatQrImage": "/uploads/wechat-qr.png"
+  },
+  "hero": {
+    "showreelVideo": "/uploads/showreel.mp4",
+    "showreelPoster": "/uploads/hero.jpg"
+  },
+  "awards": [
+    {
+      "id": "aw-national-photo",
+      "rank": "优秀奖（国家级）",
+      "title": "全国青年摄影大赛",
+      "project": "人像与光影叙事摄影参赛作品",
+      "issuer": "全国青年摄影大赛组委会",
+      "year": "2022",
+      "level": "国家级权威竞赛",
+      "certificateNo": "NYPC-2022-WJR-01",
+      "description": "凭借精准的场景光影调度与人像情绪捕捉，荣获国家级优秀奖。",
+      "certificateImage": "/uploads/cert-national.jpg"
+    }
+  ]
+}
