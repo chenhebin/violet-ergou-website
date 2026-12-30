@@ -71,11 +71,11 @@
 
 .horizontal-words__h2 {
   font-family: var(--font-display);
-  font-size: clamp(3.6rem, 8.6vw, 8.6rem);
-  line-height: 1;
+  font-size: clamp(3.4rem, 8.2vw, 8.2rem);
+  line-height: 1.12;
   font-weight: 900;
   margin: 0;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.01em;
   color: var(--color-dark);
   position: relative;
   z-index: 2;
@@ -97,14 +97,18 @@
 
 .horizontal-words__bottom-text-l {
   font-family: var(--font-body);
-  font-size: 1.25rem;
-  line-height: 1.65;
+  font-size: 1.2rem;
+  line-height: 1.85;
+  letter-spacing: 0.01em;
   font-weight: 500;
   color: var(--color-dark);
   margin: 0;
 }
 
 .horizontal-words__bottom-text-l em {
-  font-family: var(--font-serif-italic);
-  font-style: italic;
+  font-family: var(--font-serif-editorial);
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0.025em;
+  font-size: 1.05em;
 }

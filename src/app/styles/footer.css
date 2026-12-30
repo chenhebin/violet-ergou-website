@@ -41,18 +41,19 @@
   color: var(--color-black);
   border-radius: 20px;
   border-bottom-left-radius: 1px;
-  font-size: 0.95rem;
-  font-weight: 600;
+  font-size: 0.94rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
   width: fit-content;
   cursor: url("/svg/cursor-text.svg") 8 12, text;
 }
 
 .footer-column h3 {
   font-family: var(--font-display);
-  font-size: 2rem;
+  font-size: 1.92rem;
   font-weight: 900;
-  line-height: 1.18;
-  letter-spacing: -0.8px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
   cursor: url("/svg/cursor-pointer.svg") 12 12, pointer;
   margin: 0;
 }
@@ -60,9 +61,10 @@
 .footer-column address {
   font-family: var(--font-display);
   font-style: normal;
-  font-size: 1.85rem;
+  font-size: 1.78rem;
   font-weight: 900;
-  line-height: 1.25;
+  line-height: 1.38;
+  letter-spacing: -0.01em;
   cursor: url("/svg/cursor-text.svg") 8 12, text;
 }
 
@@ -125,8 +127,10 @@
 
 .footer-note {
   font-size: 0.92rem;
+  font-weight: 400;
   opacity: 0.85;
-  line-height: 1.45;
+  line-height: 1.65;
+  letter-spacing: 0.01em;
   cursor: url("/svg/cursor-text.svg") 8 12, text;
 }
 

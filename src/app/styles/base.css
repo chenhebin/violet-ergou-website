@@ -28,9 +28,10 @@
   --color-dark: #1a1a1a;
   --color-black-soft: #111111;
   --color-black-deep: #0a0a0a;
-  --font-display: "Epilogue", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
-  --font-body: "DM Sans", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
-  --font-serif-italic: "Times New Roman", "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;
+  --font-display: "Epilogue", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-body: "DM Sans", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-serif-editorial: "Instrument Serif", "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
+  --font-serif-italic: "Instrument Serif", "Noto Serif SC", "Songti SC", Georgia, serif;
   --font-mono: "JetBrains Mono", "SF Mono", Menlo, monospace;
 }
 
@@ -57,6 +58,9 @@ html {
   scrollbar-width: none;
   -ms-overflow-style: none;
   overflow-x: clip;
+  font-synthesis: none;
+  font-synthesis-weight: none;
+  font-synthesis-style: none;
 }
 
 body {
@@ -68,6 +72,9 @@ body {
   -ms-overflow-style: none;
   cursor: url("/svg/cursor-default.svg") 2 0, auto;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-synthesis: none;
 }
 
 html::-webkit-scrollbar,

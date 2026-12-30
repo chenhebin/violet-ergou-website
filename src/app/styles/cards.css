@@ -29,12 +29,12 @@
 
 .card-title {
   text-align: left;
-  font-size: 2rem;
+  font-size: 1.92rem;
   font-family: var(--font-display);
   font-weight: 900;
   margin-top: 22px;
-  line-height: 1.05;
-  letter-spacing: -1px;
+  line-height: 1.18;
+  letter-spacing: -0.01em;
 }
 
 .card-subtitle {
@@ -128,12 +128,13 @@
 }
 
 .card-list li {
-  font-size: 1.02rem;
-  font-weight: 550;
+  font-size: 1rem;
+  font-weight: 500;
   display: flex;
   align-items: flex-start;
   gap: 11px;
-  line-height: 1.38;
+  line-height: 1.5;
+  letter-spacing: 0.005em;
   text-align: left;
 }
 

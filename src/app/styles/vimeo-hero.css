@@ -157,15 +157,16 @@
 .vimeo-hero__title {
   font-family: var(--font-display);
   font-weight: 900;
-  font-size: clamp(2.35rem, 6.2vw, 6.1rem);
-  line-height: 1.06;
-  letter-spacing: -2.5px;
+  font-size: clamp(2.25rem, 5.75vw, 5.7rem);
+  line-height: 1.2;
+  letter-spacing: -0.015em;
   color: var(--color-white);
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  align-items: baseline;
   justify-content: center;
-  gap: 0.08em 0.18em;
+  gap: 0.06em 0.08em;
+  text-shadow: 0 4px 28px rgba(0, 0, 0, 0.28);
   user-select: none;
   pointer-events: auto;
   cursor: url("/svg/cursor-text.svg") 8 12, text;
@@ -185,10 +186,11 @@
 }
 
 .vimeo-hero__title em {
-  font-family: var(--font-serif-italic);
-  font-style: italic;
+  font-family: var(--font-serif-editorial);
+  font-style: normal;
   font-weight: 400;
-  letter-spacing: -1px;
+  letter-spacing: 0.03em;
+  margin: 0 0.06em;
   color: var(--color-lightgreen);
 }
 
@@ -237,8 +239,8 @@
   top: 52%;
   left: 50%;
   transform: translate(-50%, -50%);
-  width: 118%;
-  height: 122%;
+  width: 114%;
+  height: 115%;
   color: var(--color-white);
   overflow: visible;
   pointer-events: none;

@@ -17,26 +17,27 @@
 
 .motion-card__title {
   font-family: var(--font-display);
-  font-size: clamp(3rem, 6.6vw, 6.6rem);
-  font-weight: 850;
-  line-height: 1.02;
-  letter-spacing: -4px;
+  font-size: clamp(2.6rem, 5.6vw, 5.6rem);
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
   color: var(--color-dark);
   margin-bottom: 0;
   cursor: url("/svg/cursor-text.svg") 8 12, text;
 }
 
 .motion-card__subtitle {
-  font-family: var(--font-serif-italic);
+  font-family: var(--font-serif-editorial);
   font-style: italic;
   font-weight: 400;
-  font-size: clamp(3rem, 6.8vw, 6.8rem);
-  line-height: 1.12;
-  letter-spacing: -2px;
+  font-size: clamp(3.3rem, 7.2vw, 7.4rem);
+  line-height: 1.08;
+  letter-spacing: -0.01em;
   color: var(--color-dark);
   position: relative;
   display: inline-block;
-  margin-top: 4px;
+  margin-top: 6px;
 }
 
 .motion-card__sticker {
@@ -259,10 +260,10 @@
 
 .motion-card__description {
   font-family: var(--font-body);
-  font-size: 1.2rem;
-  font-weight: 500;
-  line-height: 1.75;
+  font-size: 1.12rem;
+  font-weight: 400;
+  line-height: 1.88;
   color: var(--color-dark);
-  letter-spacing: -0.2px;
+  letter-spacing: 0.01em;
   cursor: url("/svg/cursor-text.svg") 8 12, text;
 }

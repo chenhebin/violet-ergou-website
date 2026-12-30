@@ -22,19 +22,22 @@
 }
 
 .main-title {
-  font-size: clamp(2.8rem, 5.8vw, 5.8rem);
+  font-size: clamp(2.5rem, 5.2vw, 5.2rem);
   font-family: var(--font-display);
   font-weight: 900;
-  letter-spacing: -3px;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
   color: var(--color-black);
   cursor: url("/svg/cursor-text.svg") 8 12, text;
 }
 
 .italic-text {
-  font-family: var(--font-serif-italic);
-  font-style: italic;
-  font-weight: 400;
-  margin-left: 4px;
+  font-family: var(--font-serif-editorial);
+  font-style: normal;
+  font-weight: 300;
+  letter-spacing: 0.03em;
+  margin-left: 0.08em;
 }
 
 .title-underline-svg {

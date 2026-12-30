@@ -197,8 +197,8 @@ export const defaultProfile = {
   },
 
   motionCardsSection: {
-    titleLine1: "不止会剪辑，",
-    titleLine2: "更懂流量与转化。",
+    titleLine1: "不止会剪辑",
+    titleLine2: "更懂流量与转化",
     italicSubtitle: "from 800w+ to 5000w+.",
     description:
       "拥有从脚本策划、实景拍摄、精剪包装到数据投放复盘的全链路实战能力：一年创造带货营收 800W+ 位居公司消耗榜 TOP.1，同时为娱乐公司艺人产出 100+ 条短视频斩获 5,000W+ 真实播放。点击下方任意战绩卡片可查看项目溯源。",
@@ -381,7 +381,7 @@ export const defaultProfile = {
 
   serviceCardsSection: {
     titlePrefix: "荣誉奖状与",
-    titleItalic: "核心实力:",
+    titleItalic: "核心实力",
     hint: "悬停展开彩色档案卡 · 点击带「奖状」标记的条目可弹出高清荣誉证书灯箱",
     cards: [
       {
@@ -706,7 +706,7 @@ export const defaultProfile = {
   doubleMarquee: {
     titleLine1: "合作履历与",
     titleLine2Prefix: "硬核",
-    titleLine2Italic: "战绩:",
+    titleLine2Italic: "战绩",
     tiles: [
       { id: "m-1", title: "厦门菠萝头", subtitle: "剪辑师 / 编导", tag: "23.08–25.02" },
       { id: "m-2", title: "800W+", subtitle: "一年带货营收", tag: "消耗榜 TOP.1" },
